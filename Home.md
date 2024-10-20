@@ -1,5 +1,5 @@
 
-**# # Welcome to Daniboy Entertainment**
+# **# # Welcome to Daniboy Entertainment**
 At Daniboy Entertainment, we believe that every celebration is a story waiting to be told. With a passion for creating unforgettable moments, we specialize in providing exceptional entertainment services for a variety of events. From joyous weddings to milestone birthdays and memorable graduations, our dedicated team is here to ensure that your special day is celebrated in style.
 
 ## **# Our Mission**
