@@ -1,8 +1,9 @@
 
  ****Welcome to Daniboy Entertainment**
+
 At Daniboy Entertainment, we believe that every celebration is a story waiting to be told. With a passion for creating unforgettable moments, we specialize in providing exceptional entertainment services for a variety of events. From joyous weddings to milestone birthdays and memorable graduations, our dedicated team is here to ensure that your special day is celebrated in style.
 
-## ** Our Mission**
+## **Our Mission**
 Our mission is simple: to bring joy and entertainment to your most cherished moments. We strive to provide top-notch services that exceed our clients' expectations, making every event a unique and unforgettable experience. At Daniboy Entertainment, we understand the importance of each celebration, and we are committed to making it extraordinary.
 
 ## **Our Services**
@@ -20,7 +21,7 @@ Explore our vibrant media gallery, showcasing highlights from past events. Our w
 
 **Video Embeds**: Watch our event highlights to see how we bring celebrations to life.
 **Audio Clips: **Listen to samples of the music and entertainment we provide to enhance your event atmosphere.
-# # **Comment Section**
+## **Comment Section**
 Engage with our content through our innovative comment section. Inspired by the user-friendly design of Telegram, users can easily click to reveal the comment area for each media piece. This seamless interaction allows you to share your thoughts and feedback without navigating away from the content.
 
 **Our Core Values**
